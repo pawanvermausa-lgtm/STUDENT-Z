@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>student app</title>
+
+    <style>
+
+      h2 {
+        color: white;
+        background: blue;
+        border-radius: 20px;
+        width: 70px;
+        text-align: center;
+      }
+
+body {
+  margin: 0;
+  padding: 20px 15px;
+  background: skyblue;
+  font-family: Arial, sans-serif;
+  color: #292929;
+}
+      
+      .subject-card {
+        width: 10px 100px;
+        max-width: 400px;
+        box-sizing: border-box;
+        margin-left: 0%;
+        border-radius: 50px;
+        background: white;
+        text-align: center;
+      }
+
+      h1 {
+        color:#292929;
+        text-align: center;
+        padding-top: 2px;
+      }
+
+      .pdf-btn {
+        background: blue;
+        border-radius: 20px;
+      }
+
+      .pdf-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .image-btn {
+        background: blue;
+        border-radius: 20px;
+      }
+
+      .image-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .solve-btn {
+        background: green;
+        border-radius: 20px;
+      }
+
+      .solve-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .buttons button {
+        width: 30%;
+      }
+
+      .buttons button:active {
+        opacity: o.8;
+      }
+
+      h3 {
+        width: 5px 70px;
+        background: blue;
+        color: white;
+        text-align: center;
+        border-radius: 20px;
+        padding: 20px;
+      }
+
+      .search-box {
+    margin: 20px 15px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 15px;
+    font-size: 17px;
+    border: 2px solid #2864e8;
+    border-radius: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+      h4 {
+        width: 80px;
+        background: green;
+        color: white;
+        text-align: center;
+        border-radius: 40px;
+        margin-left: 280px;
+        padding-bottom: 0%;
+        text-decoration: center;
+        
+      }
+
+</style>
+    
+  </head>
+  <body>
+
+    <a href="homepage.html"><h2>BACK</h2></a>
+
+    <main>
+      <from>
+
+       <div class="search-box">
+    <input
+        type="search"
+        id="searchInput"
+        placeholder="Search subject, year...">
+      </div> 
+         
+        <h3>2025 previous year question paper</h3>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(HINDI)</h1>
+        <h4>FREE</h4>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn">
+          <a href="https://drive.google.com/file/d/12dqLiKVLytw07F2tcEoVWdlFulZaflEI/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>...<br>SOON</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1ltgsCyFuvue5yJmkh52RhiFpVpH1_b6G/view?usp=drivesdk">SOLVE<br>QUESTION<br>PAPER</a></button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(ENGLISH)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1_BFMkE-rDgt-1igddmYtcY3z3ZaHxyR2/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="englishPremiumBtn" onclick="openEnglishPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(MATHMATICS)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1PzAU6yoPg2llxPpD7rzjJiwMeiEcmrqN/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="MathematicsPremiumBtn" onclick="openMathematicsPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(physics)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/17s-Zn7CN3YaZFnXAs7wNlj-eVd424iTK/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="PhysicsPremiumBtn" onclick="openPhysicsPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(HOME SCIENCE)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1gN2gtcooQB7vKBQ1Wqn1sqHtdlZz3X2X/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="HomeSciencePremiumBtn" onclick="openHomeSciencePremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(CHEMISTRY)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1JtRE5QjgzGlPi1GLWAJmShGksGkhdaZy/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="ChemistryPremiumBtn" onclick="openChemistryPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(BIOLOGY)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1gvlJS55i84kOF6wWurIFfXlfkfv5ugSb/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="BiologyPremiumBtn" onclick="openBiologyPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(ECONOMICS)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1-zhhq7n1HMzMh2fjFeWQJHoypsJOWXlR/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="EconomicsPremiumBtn" onclick="openEconomicsPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(COMPUTER)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1Euk_pr82RbQk78i681FYbuHPP1ikr1lD/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="ComputerPremiumBtn" onclick="openComputerPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(CHITRAKALA ALEKHAN)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1V6B_781XvUmOA1R23TO2MemRVILUkUAF/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn"id="ChitrakalaPremiumBtn" onclick="openChitrakalaPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(GEOGRAPHY)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1Mi9QvRSluP2wDM6i92p8qtU42g1h5Kwd/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="GeographyPremiumBtn" onclick="openGeographyPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(BUSINESS STUDIES)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1d25eLCmKhjQ1yosJkbP9WaUpuaQFIdua/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="BusinessStudiesPremiumBtn" onclick="openBusinessStudiesPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(ACCOUNTANCY)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1QjlRW4jOlUgQANFeLp90LE5r39Azx77f/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="AccountancyPremiumBtn" onclick="openAccountancyPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(NAGRIK SASHTRA)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1VvoWBHV-ka_pMngNtiyh8u2snDAy0BZw/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="CiviscPremiumBtn" onclick="openCiviscPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(SANSKRIT)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1ZoAdACQLGGHNIRypcjuD0EDDs5IBR6UA/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="SanskritPremiumBtn" onclick="openSanskritPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 12 <br>(SOCIALOGY)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1WdrnpjlGHRR-8Jg6WH-JZQqHQjiyoee4/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="SocialogyPremiumBtn" onclick="openSocialogyPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+         <h1>UP BOARD 2025 CLASS 12 <br>(SIKSHASASHTRA)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1t1k40YSRILVUOnefIEUOfAEcUey3pCRx/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="EducationPremiumBtn" onclick="openEducationPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+         <h1>UP BOARD 2025 CLASS 12 <br>(HISTORY)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1WaBTC2HUnlEP3p3mnRnuGxl-w3hTk8Dy/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="HistoryPremiumBtn" onclick="openHistoryPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+         <h1>UP BOARD 2025 CLASS 12 <br>(GENERAL HINDI)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1igQWqbYNrfsf6OyKQ5MK3pGhRHCM0stt/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="GeneralHindiPremiumBtn" onclick="openGeneralHindiPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h5>unlock all premium question<br>papers for 99 Rupees but<br><mark>new user only 49 rupees</mark></h5>
+
+        
+        <div class="premium-card">
+          <div class="buttons">
+            <button class="premium-btn" id="allPremiumBtn" onclick="premiumActive()">click on pay 49</button>
+          </div>
+        </div>
+
+        <hr>
+        <hr>
+        <h3>2024 previous year question paper<BR>COMMING SOON</BR></h3>
+    
+      </from>
+    </main>
+
+    
+<script>
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", function () {
+    const words = this.value
+        .toLowerCase()
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean);
+
+    const headings = document.querySelectorAll("h1");
+
+    headings.forEach(function (heading) {
+        const card = heading.nextElementSibling;
+
+        if (!card || !card.classList.contains("subject-card")) {
+            return;
+        }
+
+        const text = (
+            heading.textContent + " " + card.textContent
+        ).toLowerCase();
+
+        
+let match = true;
+
+for (let i = 0; i < words.length; i++) {
+    if (!text.includes(words[i])) {
+        match = false;
+        break;
+    }
+}
+
+        heading.style.display = match ? "" : "none";
+        card.style.display = match ? "" : "none";
+    });
+});
+</script>
+
+    <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js";
+  import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";
+  import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDswPxf3pir49NAUXrBI2QkGcez_HsFMWU",
+    authDomain: "student-app-c7483.firebaseapp.com",
+    projectId: "student-app-c7483",
+    storageBucket: "student-app-c7483.firebasestorage.app",
+    messagingSenderId: "25179306637",
+    appId: "1:25179306637:web:b0e956c19983341e3400c4",
+    measurementId: "G-45E8PRNREF"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+
+  let currentUser = null;
+
+  onAuthStateChanged(auth, (user) => {
+    currentUser = user;
+  });
+
+  // Yeh ek hi function aapke saare subjects ke liye kaam karega
+  async function checkAndOpenPaper(subjectFieldName) {
+    if (!currentUser) {
+      alert("LOGIN FIRST FOR APP!");
+      return;
+    }
+
+    try {
+      // 1. User ka premium status check karna ('user' collection se)
+      const userRef = doc(db, "user", currentUser.uid);
+      const userSnap = await getDoc(userRef);
+
+      if (!userSnap.exists()) {
+        alert("STUDENT RECORD NOT FOUND.");
+        return;
+      }
+
+      const studentData = userSnap.data();
+
+      // Aapke Firestore screenshot ke hisab se '10UPBOARD2025' ya 'premiumActive' check kar rahe hain
+      if (studentData["12UPBOARD2025"] === true || studentData.premiumActive === true) {
+        
+        // 2. Agar premium hai, toh 'PAPERS' collection se link nikalna
+        const paperRef = doc(db, "PAPERS", "12UPBOARD2025");
+        const paperSnap = await getDoc(paperRef);
+
+        if (paperSnap.exists()) {
+          const papersData = paperSnap.data();
+          const pdfLink = papersData[subjectFieldName];
+
+          if (pdfLink) {
+            window.open(pdfLink, "_blank");
+          } else {
+            alert("THIS PAPER IS NOT UPLOAD, COMING SOON!");
+          }
+        } else {
+          alert("PAPERS NOT FOUND DATABASE.");
+        }
+
+      } else {
+        // Agar premium nahi hai toh payment page par bhejein
+        window.location.href = "payment.html";
+      }
+
+    } catch (error) {
+      console.error(error);
+      alert("Error aa gaya hai, kripya dubara koshish karein.");
+    }
+  }
+
+  // Aapke HTML buttons ke saare purane onclick functions ko yahan jod diya hai:
+  window.openAccountancyPremium = () => checkAndOpenPaper("ACCOUNTANCY");
+  window.openBiologyPremium = () => checkAndOpenPaper("BIOLOGY");
+  window.openBusinessStudiesPremium = () => checkAndOpenPaper("BUSINESS STUDIES");
+  window.openChemistryPremium = () => checkAndOpenPaper("CHEMISTRY");
+  window.openChitrakalaPremium = () => checkAndOpenPaper("CHITRAKALA");
+  window.openCiviscPremium = () => checkAndOpenPaper("CIVISC");
+      window.openComputerPremium = () => checkAndOpenPaper("COMPUTER");
+      window.openEconomicsPremium = () => checkAndOpenPaper("ECONOMICS");
+      window.openEducationPremium = () => checkAndOpenPaper("EDUCATION");
+      window.openEnglishPremium = () => checkAndOpenPaper("ENGLISH");
+      window.openGeneralHindiPremium = () => checkAndOpenPaper("GENERAL HINDI");
+      window.openGeographyPremium = () => checkAndOpenPaper("GEOGRAPHY");
+      window.openHindiPremium = () => checkAndOpenPaper("HINDI");
+      window.openHistoryPremium = () => checkAndOpenPaper("HISTORY");
+      window.openHomeSciencePremium = () => checkAndOpenPaper("HOME SCIENCE");
+      window.openMathematicsPremium = () => checkAndOpenPaper("MATHEMATICS");
+            window.openPhysicsPremium = () => checkAndOpenPaper("PHYSICS");
+            window.openSanskritPremium = () => checkAndOpenPaper("SANSKRIT");
+            window.openSocialogyPremium = () => checkAndOpenPaper("SOCIALOGY");
+
+  // Neeche wala "click on pay 49" button
+  window.premiumActive = () => {
+    window.location.href = "payment.html";
+  };
+</script>
+
+  </body>
+</html>
