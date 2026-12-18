@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>student app</title>
+
+    <style>
+
+      h2 {
+        color: white;
+        background: blue;
+        border-radius: 20px;
+        width: 70px;
+        text-align: center;
+      }
+
+body {
+  margin: 0;
+  padding: 20px 15px;
+  background: skyblue;
+  font-family: Arial, sans-serif;
+  color: #292929;
+}
+      
+      .subject-card {
+        width: 10px 100px;
+        max-width: 400px;
+        box-sizing: border-box;
+        margin-left: 0%;
+        border-radius: 50px;
+        background: white;
+        text-align: center;
+      }
+
+      h1 {
+        color:#292929;
+        text-align: center;
+        padding-top: 2px;
+      }
+
+      .pdf-btn {
+        background: GREEN;
+        border-radius: 20px;
+      }
+
+      .pdf-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .image-btn {
+        background: GREEN;
+        border-radius: 20px;
+      }
+
+      .image-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .solve-btn {
+        background: GREEN;
+        border-radius: 20px;
+      }
+
+      .solve-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .buttons button {
+        width: 30%;
+      }
+
+      .buttons button:active {
+        opacity: o.8;
+      }
+
+      h3 {
+        width: 5px 70px;
+        background: blue;
+        color: white;
+        text-align: center;
+        border-radius: 20px;
+        padding: 20px;
+      }
+
+      .search-box {
+    margin: 20px 15px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 15px;
+    font-size: 17px;
+    border: 2px solid #2864e8;
+    border-radius: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+      h4 {
+        width: 80px;
+        background: green;
+        color: white;
+        text-align: center;
+        border-radius: 40px;
+        margin-left: 280px;
+        padding-bottom: 0%;
+        text-decoration: center;
+        
+      }
+
+      h5 {
+        padding: 4px;
+        width: 200px;
+        background: green;
+        color: white;
+        text-align: center;
+        border-radius: 40px;
+        text-decoration: none;
+      }
+
+      .paper1-btn {
+        background: blue;
+        border-radius: 20px;
+      }
+
+      .paper1-btn {
+        color: white;
+        text-decoration: none;
+      }
+
+      .paper2-btn {
+        background: blue;
+        border-radius: 20px;
+      }
+
+      .paper2-btn {
+        color: white;
+        text-decoration: none;
+      }
+
+      .paper3-btn {
+        background: blue;
+        border-radius: 20px;
+      }
+
+      .paper3-btn {
+        color: white;
+        text-decoration: none;
+      }
+
+</style>
+    
+  </head>
+  <body>
+
+    <a href="homepage.html"><h2>BACK</h2></a>
+
+    <main>
+      <from>
+
+       <div class="search-box">
+    <input
+        type="search"
+        id="searchInput"
+        placeholder="Search subject, year...">
+      </div> 
+         
+        <h3>2025 previous year question paper</h3>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(HINDI A)</h1>
+        <h4>FREE</h4>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/10GpUEzzAlGmSyAEYCKuezQv3iMMqJpSG/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1rA14bKb6cwpdpu8mouwj4ZS4CIu_-kHu/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1xtYUyEmrZ4MSAhyBcw1yVko8n8HDoiei/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+    </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI A', 'SET1.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI A', 'SET1.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI A', 'SET1.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1PQBkB15LAJaqeetuDbxeiZ0r1U3Ti9S3/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1ehftmUFTWOChfpVdOlQ2pT0_49YUT9Rg/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/14sDMqtX-Ei-VvALBgHX6pGRCQPumQUPo/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI A', 'SET2.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI A', 'SET2.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI A', 'SET2.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+      <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1tDXiCSc3PNm5KGJq_JZrT_oyyCWOxlWW/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1Q3fKox75BZOUgaxS-uRHS2726TrNW9PQ/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1Um-6I6tQKVjTghJXULorURzRGB-4TCvu/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+      </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI A', 'SET3.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI A', 'SET3.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI A', 'SET3.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+      <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1DfceTGFugFienZXWD3rNPk2aMcAkwBgy/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1WN-d55dy9oceaeJunNcbrHRf-T_ucg7D/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/13zx-qzcM70twAN5waB2-Oh_n84dTdILl/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+      </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI A', 'SET4.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI A', 'SET4.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI A', 'SET4.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+      <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1JukuC0f2eVhd28G_ZMvYXzpC-WKctbY6/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1Pj4dOoOmlFr0EnNyohM7OOfZFQIbW_33/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1pSCmsES6MaJXvBCLGuxv_QY8cKKEzMr7/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+      </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI A', 'SET5.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI A', 'SET5.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI A', 'SET5.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+      <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1PoPQxjzE0Cc2qY3PkxtMCNUkM3PQT6WC/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1Od_aDVOfpzS1CCX6tL7q7R2CIE3Xki_A/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/115wbQ0Y-hOKfDA3BeBIXIyHfZNQMSHoA/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+      </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI A', 'SET6.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI A', 'SET6.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI A', 'SET6.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(HINDI B)</h1>
+        
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1RLA9Sa6DI3ylhZ4I8i6-maBE6Jqv2rbn/view?usp=drivesdk">SET<br>1<br>PDF</></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/13_IH14IhUeSgRAeFMX3RsOOZwcJ_cEOp/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1hmJoJNbhI-Kp8DR5u7AaxtwAChKrUQ1X/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI B', 'SET1.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI B', 'SET1.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI B', 'SET1.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1h0gtXkIZ_cQdSNHMT5HGkEcIwrsY_dNd/view?usp=drivesdk">SET<br>1<br>PDF</></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1EakVPkgH0LKe7tOTM0LkOSXKrYo-4Vp0/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/19N2uqZ5KG37h66dD8mlfWjqJuPmHwfHc/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI B', 'SET2.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI B', 'SET2.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI B', 'SET2.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/15Yo-eXKXCuwix1FtZrBMzBUthw0bD4Zv/view?usp=drivesdk">SET<br>1<br>PDF</></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1Uzu3lBHaWSF5I6zOyT03wj0c1B0356gK/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1lUpq-kVqUh6fvNrJYlM84oNqjSkeHpj3/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI B', 'SET3.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI B', 'SET3.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI B', 'SET3.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1l6UTRgCpJALOvTIRpFvkWxxTTJYproxP/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1PNX_mx4pVKVncvTUuUa3rr1bGALZno7K/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1rSW1XrituA7RBDc3xe4z79sfBKcVKUGG/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI B', 'SET4.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI B', 'SET4.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI B', 'SET4.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+      <button class="pdf-btn"><a href="https://drive.google.com/file/d/1SivcHOvpwzt4g7bUg306Uvbl_xznNL9o/view?usp=drivesdk">SET<br>1<br>PDF</></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/13NeHTAAPOgyvb8BzEOVpZp-bJdwpIzrn/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1YqqoxKcXW4P9bnsZWDiFyCRla0UYo5dO/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI B', 'SET5.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI B', 'SET5.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI B', 'SET5.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/15bgTwV13Cu9P6Nmmr_pzr0J8UV9icQDO/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1AjUChaTe5dgoRahDqKP4VThOa2GDuRTV/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/18jPAppYt9_0KzbmQxHQuZzNJDrcBrFMq/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('HINDI B', 'SET6.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('HINDI B', 'SET6.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('HINDI B', 'SET6.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(ENGLISH LITERATURE)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1g5uRJWSVhc3H2X78cMamzV0ZPBUtTjvY/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1pgBHCWA6mp4cMjTrqUGdZce89ucjp2DI/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1NdDhgtGPClRIWJuF4GhAtj7JjSJe32JH/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('ENGLISH LITERATURE', 'SET1.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('ENGLISH LITERATURE', 'SET1.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('ENGLISH LITERATURE', 'SET1.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1ngGsYFWUpKnXP9B6eHBDYMOW315ZElas/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1wjJAjlksutT_Q1oVNbYcJT0ZmdsDNm0o/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1BUhzm8rjz67-njjY-hHTZD1BWsKyAJD3/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('ENGLISH LITERATURE', 'SET2.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('ENGLISH LITERATURE', 'SET2.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('ENGLISH LITERATURE', 'SET2.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1Vd6VxMmxSasQLqjNIRekDeqX0dzuHUYe/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1ocMcRc6rroWea5BkqaqT6jr7xZ8FBTJm/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1GVCHe3NUTZxVgKsTJCmoYypWh_5-4-_P/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('ENGLISH LITERATURE', 'SET3.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('ENGLISH LITERATURE', 'SET3.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('ENGLISH LITERATURE', 'SET3.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1TifhfIg9yhNP6M67VzKt6yx61FEV4Y6V/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1vt0HL_IYliOYTXS7r_DziWtn4-jfK0Bp/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1k6-VCdwu9jjEQBz0cOpOPi8sHrVWrEIY/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('ENGLISH LITERATURE', 'SET4.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('ENGLISH LITERATURE', 'SET4.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('ENGLISH LITERATURE', 'SET4.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1a_b8TqNepxTAoaRddBG-EZiFpa7RCg7I/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1TM1wfUa3qWVNmOwA8PZqNCRQcMA058Dv/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1ZlW5w06_14USmBn22bp4g3BQwYZLLwL4/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('ENGLISH LITERATURE', 'SET5.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('ENGLISH LITERATURE', 'SET5.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('ENGLISH LITERATURE', 'SET5.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1tPv9chyKHCUpN419X415-ILZV084c8uv/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1hDok7rqgfmSrZ-86whlbTjwJXMJ421lS/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1eS_xRWLfiZIouxrEisrka-feslUomRiy/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('ENGLISH LITERATURE', 'SET6.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('ENGLISH LITERATURE', 'SET6.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('ENGLISH LITERATURE', 'SET6.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        
+        <h1>CBSE CBSE 2025 CLASS 10 <br>(ENGLISH COMMUNICATIVE)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1ejVEKOZfAyvQbrvGUWhRQn-ClHYyzEOz/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('ENGLISH COMMUNICATIVE')">ENGLISH<br>SOLVE<br>PAPER</button>
+      </div>
+        </div>
+
+        
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(MATHEMATICS BASIC)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1Y0wLSuDLfzVw-5LPjPR0hqkktTCC7zL8/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1KJhipouzMrBQuRsmZ4lD_a8EaSp5GV8Q/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1tTYBf1I_ycNooklnU5xRmwfVlZ4JbNJd/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS BASIC', 'SET1.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS BASIC', 'SET1.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS BASIC', 'SET1.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1d_uUgxGXIx1y_wk6jGc2q8mkGWaifjEg/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1y7-QJ-EBTlDyiHoELcVevt9fQSNTnx8J/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1vjxa4VPuEGVr0rLq9_-008vC8yfRd1ve/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS BASIC', 'SET2.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS BASIC', 'SET2.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS BASIC', 'SET2.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1VGlaWChyU57OwegQKJrldwMHFM_mdt3S/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1D8GkOkkbW4cuVj9MF-7y9aKlTOt9A3lJ/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/18L6LwGHVaCuCnoUH7yZSJGK8fNgz403u/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS BASIC', 'SET3.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS BASIC', 'SET3.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS BASIC', 'SET3.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1U6UNB-xf8yh2Y06fpte0mh8nRvob9zrZ/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1c_NR4CjktdUbDxw7MCSzRh3G4pR-a12W/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1Pr1XvD-wKHSkCvsqMgKHCvyCF7gcDEVy/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS BASIC', 'SET4.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS BASIC', 'SET4.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS BASIC', 'SET4.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1lGY5u3sWOlzEdwBNKzt7rIfQFZ3T9EqS/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1RJbibUXrBe5Gtprj_tu-H0YGGwN4tNjp/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/15A-D78m7wHd0bVSQWvH4gO0qoClHNUQw/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS BASIC', 'SET5.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS BASIC', 'SET5.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS BASIC', 'SET5.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1PV2I6aC-OyjAloZbe2AJHdGw9lPI0z7c/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1hI9J6p6DEiqxEK0OTxE0xDm7cmX7wH0x/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1PUMOvGD_l77uKWIeYOekNdfAzF8ildAp/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+
+          <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS BASIC', 'SET6.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS BASIC', 'SET6.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS BASIC', 'SET6.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+                  <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1aWRqK5c8hNlAt0ZpOW-ify4BLjBvLh5n/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('MATHEMATICS BASIC', 'MATHS VISUAL EMPIRE')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+          
+        </div>
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(MATHEMATICS STANDARD)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1z5L3LMrIKsr624kUlEleN6SySbmo_Z4S/view?usp=drivesdk">SET<br>1<br>PDF</></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1WFgN1bVXUIkNnjFnR-r4EQXE2J21_XeA/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/112Lo0Z8PSxmlBrwmEyWwqKqs--48Ft4q/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS STANDARD', 'SET1.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS STANDARD', 'SET1.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS STANDARD', 'SET1.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/137ecy97idBdjrrF3SH7hV9TL0TnCJsZO/view?usp=drivesdk">SET<br>1<br>PDF</></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1IW8ASNmHmyJi_DZyJDeqTMcLWRSUI3cV/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1CSYBxFwgqp9NFc7f80Oc0tFK-A-vvknl/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS STANDARD', 'SET2.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS STANDARD', 'SET2.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS STANDARD', 'SET2.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1dC9QvaTsj_1cS44PRyOWaqQ-ZkyjcNi2/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1TH4qNetQUZzs19FvGQrxnF--A7QTl-eA/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/191Cz3-BrywfLQvMVwEoHzrifoxYxQ00I/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS STANDARD', 'SET3.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS STANDARD', 'SET3.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS STANDARD', 'SET3.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1ML_tdZtsCe5-xlxY6EqHr0kEric-BzLN/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1P5orXGy1Fc0ZINhxYQY0r1V4xCJYl0UO/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1AesoAMS8uP8C5SjtEAfOLFjiXPB5G1gE/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS STANDARD', 'SET4.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS STANDARD', 'SET4.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS STANDARD', 'SET4.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1aP_IysFVy-S0oDw1VIlUXE818-Yenxg_/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1DMb9G1Bn6HekdqSsUjkmmSUskmjNRvHT/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/19vWa4t6Y7sI5BZlclKveZcHST2nSB1sm/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS STANDARD', 'SET5.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS STANDARD', 'SET5.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS STANDARD', 'SET5.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1Mc1WCdDw40_ljljWDhh8QNZ6WZTiLe6k/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1L0CFxLm1Q1cGQgRwEQo4LU2PAdSaZiSn/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1m5c4vofocsrgoodw0Pl0hkMg05h5RQRD/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+
+          <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('MATHEMATICS STANDARD', 'SET6.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('MATHEMATICS STANDARD', 'SET6.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('MATHEMATICS STANDARD', 'SET6.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        </div>
+      
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1kpwrQicKe9tRhDN3IhaVCfR-x3pnYDip/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('MATHEMATICS STANDARD', 'MATHS VISUAL EMPIRE')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(SCIENCE)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1kky53alW4XKZ0ft5D-4gMcEe-NHY-aHK/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1CKFVkwOYKNoJv8MXiE1Im8T_cQcaAeE5/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1r-BiUYMAXXI5IZcjs8ZDlY31Tvjp8I_k/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SCIENCE', 'SET1.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SCIENCE', 'SET1.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SCIENCE', 'SET1.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1NezwWVofMase3xCLT9WeBtvb-JqTNTgu/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1RE1wa_2f30wgtj9cPTHxYaGTxutjUQdL/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1KRBy-mIMajGr2745hG9fULqseYxCqhAV/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SCIENCE', 'SET2.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SCIENCE', 'SET2.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SCIENCE', 'SET2.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1i91EMywM24Y2iuSWO2mbVwwcGXL1Dw1P/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1zG3nkTwJKqhhIIs42Hgc3HHnOFN6h8Cl/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1fx-Aq_TFoKoMU9aPms-VS9xOX-KtIQWq/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SCIENCE', 'SET3.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SCIENCE', 'SET3.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SCIENCE', 'SET3.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1MeQA7MfhFC4WfojzAZAFlsJm5ZN-m_jF/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1wIFFIxImGEQ07X5VFXKErmpE1QdFRRcJ/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1ff87eMCpIF6hjoqbdVuhQjWVzjeV7PvS/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SCIENCE', 'SET4.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SCIENCE', 'SET4.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SCIENCE', 'SET4.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/193h8_Xb4BVWaQzVIJ927xi2I7S42oF_n/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1b12VJDFO1v92L_Fz9woIqmqFOkmlOIxt/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1cN-fCx_npS9awruJdkYm0eszUmuaQ4WA/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SCIENCE', 'SET5.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SCIENCE', 'SET5.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SCIENCE', 'SET5.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1quqRtlWWvBpGaht8e-Tim3HS5m1duAsC/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1ld1UeXCVbsaUWiPpZGgrmea0wX_Cb4yD/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/115K3yK3sfEfsT5fs9g6pnQIl2GbsKYIY/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SCIENCE', 'SET6.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SCIENCE', 'SET6.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SCIENCE', 'SET6.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+        
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/11OgJ1EBbaMAV1oU0cwCImBjSDZ6W2mfC/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('SCIENCE', 'SCIENCE VISUAL EMPIRE')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+
+        
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(SOCIAL SCIENCE)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1ARmORLFNxcJc9PgBVkqeG6W60DrtcQPl/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1EYQoEAI9hAtuOHpCn7KYTZMjRcv-FoNw/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1LLxqhG0cBJ6HczwHuuvqGOpT9MgctWZ-/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SOCIAL SCIENCE', 'SET1.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SOCIAL SCIENCE', 'SET1.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SOCIAL SCIENCE', 'SET1.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1teMa44d-JwVYtmkJc1XPr8dknK2kOu8q/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1bEN_Ymo5uiE0ZeAGpPbABNmSHHT6e70H/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1rJOKvuVA6aO4RkBJRQJ7oBXKgHIPyXuK/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SOCIAL SCIENCE', 'SET2.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SOCIAL SCIENCE', 'SET2.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SOCIAL SCIENCE', 'SET2.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1BO8AmIMxmRtSV_bgV4nPFnCLqt_HWXYQ/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1yF9RbcmLbd1vkNjFnpAz21-Cq5UxYYOi/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1PzJZxjbUQKwkc1nG3e-my2qbpd4dDjfG/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SOCIAL SCIENCE', 'SET3.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SOCIAL SCIENCE', 'SET3.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SOCIAL SCIENCE', 'SET3.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1vAs-qShi4aQsjecRi9t3cYBsyaP7A0qa/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1c8vAaFYyC_gZQErmig3IXZLkQ6RhTPLJ/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1dejdMP5KqKW0zu4vSEtbRdbc1yBs8TsX/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SOCIAL SCIENCE', 'SET4.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SOCIAL SCIENCE', 'SET4.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SOCIAL SCIENCE', 'SET4.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1VzYV64EhE1YeHACcSaibSxAs2dFFN8Ec/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/14FmzIY9-9xFSfYkMZNQFUycA0L3yFfQl/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1FBcKDig_aBaJ4tHY81equULHRl0kEI_-/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SOCIAL SCIENCE', 'SET5.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SOCIAL SCIENCE', 'SET5.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SOCIAL SCIENCE', 'SET5.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/16INB7mu707g6gyjGcSFL5WXzmypKvW2w/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="image-btn"><a href="https://drive.google.com/file/d/1kDkKvT4-qXvCHXwGiHuP9aYoIMiioMnr/view?usp=drivesdk">SET<br>2<br>PDF</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1YTiV6I-yneQo6Z_W2hx1hT6_MllAFCLm/view?usp=drivesdk">SET<br>3<br>PDF</a></button>
+      </div>
+        </div>
+
+        <div class="subject-card">
+          <div class="buttons">
+            <button class="paper1-btn" onclick="openset('SOCIAL SCIENCE', 'SET6.1')">SET<br>1<br>SOLVE</button>
+            <button class="paper2-btn" onclick="openset('SOCIAL SCIENCE', 'SET6.2')">SET<br>2<br>SOLVE</button>
+            <button class="paper3-btn" onclick="openset('SOCIAL SCIENCE', 'SET6.3')">SET<br>3<br>SOLVE</button>
+          </div>
+        </div>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(HOME SCIENCE)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1tmU5IutLjymw6gDeTB4Vekhr2Po3R0KC/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('HOME SCIENCE')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(SANSKRIT)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1h0iBoIyS1spsfLP-j6oEJef5h2r9n-4D/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('SANSKRIT')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(SANSKRIT COMMUNICATIVE)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1KIXif38nRFFCA2p5KbOnvTJWRlMupFIw/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('SANSKRIT COMMUNICATIVE')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(URDU A)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/drive/folders/1vLa9Td3QCuU-4m676z6p-R2Q_si2kxbJ">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('URDU A')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(URDU B)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/drive/folders/1kfsVzmh5OaMJw5InKbUafo_80TAeAahi">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('URDU B')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(AGRICULTURE)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1FU0ULxVx9bPFRSrodlKCypIoOzKWVycX/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('AGRICULTER')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div>
+
+        <h1>CBSE BOARD 2025 CLASS 10 <br>(APPAREL)</h1>
+        <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1fy5Je6exTVmRVamaP8iA0jDa-AGDWaMe/view?usp=drivesdk">SET<br>1<br>PDF</a></button>
+        <button class="paper3-btn" onclick="openset('APPAREL')">SET<br>3<br>SOLVE</button>
+      </div>
+        </div> 
+
+        <h5>unlock all premium question<br>papers for 149 Rupees but<br><mark>new user only 99 rupees</mark></h5>
+
+        
+        <div class="premium-card">
+          <div class="buttons">
+            <button class="premium-btn" id="allPremiumBtn" onclick="premiumActive()">click on pay 99</button>
+          </div>
+        </div>
+
+
+        <hr>
+        <hr>
+        <h3>CBSE BOARD 2024 CLASS 10 COMMING SOON</h3>
+        
+      </from>
+    </main>
+
+    
+<script>
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", function () {
+    const words = this.value
+        .toLowerCase()
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean);
+
+    const headings = document.querySelectorAll("h1");
+
+    headings.forEach(function (heading) {
+        const card = heading.nextElementSibling;
+
+        if (!card || !card.classList.contains("subject-card")) {
+            return;
+        }
+
+        const text = (
+            heading.textContent + " " + card.textContent
+        ).toLowerCase();
+
+        
+let match = true;
+
+for (let i = 0; i < words.length; i++) {
+    if (!text.includes(words[i])) {
+        match = false;
+        break;
+    }
+}
+
+        heading.style.display = match ? "" : "none";
+        card.style.display = match ? "" : "none";
+    });
+});
+</script>
+
+<div id="pdfViewerBox" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; z-index:2000;">
+  <button onclick="closePdfViewer()">Close PDF</button>
+  <div style="position:absolute; top:48px; right:0; width:65px; height:65px; z-index:2005;"></div>
+  <iframe id="pdfFrame" src="" style="width:100%; height:90%; border:none;"></iframe>
+</div>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js";
+  import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";
+  import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDswPxf3pir49NAUXrBI2QkGcez_HsFMWU",
+    authDomain: "firebaseapp.com",
+    projectId: "student-app-c7483",
+    storageBucket: "student-app-c7483.firebasestorage.app",
+    messagingSenderId: "25179306637",
+    appId: "1:25179306637:web:b0e956c19983341e3400c4",
+    measurementId: "G-45E8PRNREF"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+  let currentUser = null;
+
+
+  const CURRENT_PLAN = "10CBSE2025";
+
+  onAuthStateChanged(auth, (user) => {
+    currentUser = user;
+  });
+
+  // Aapke button ke mutabik small letters mein 'openset' rakha hai
+  window.openset = async function(subjectName, setName = null) {
+    if (!currentUser) {
+      alert("Pehle app mein Login karein!");
+      return;
+    }
+
+    try {
+      const userSnap = await getDoc(doc(db, "user", currentUser.uid));
+      if (!userSnap.exists() || userSnap.data()[CURRENT_PLAN] !== true) {
+        window.location.href = "payment1.html";
+        return;
+      }
+
+      const paperSnap = await getDoc(doc(db, "PAPERS", CURRENT_PLAN));
+      const subjectData = paperSnap.data()?.[subjectName];
+
+      const rawLink = setName ? subjectData?.[setName] : subjectData;
+
+      if (!rawLink) {
+        alert("Paper nahi mila! Firestore mein '" + subjectName + "' aur '" + setName + "' ki spelling check karein.");
+        return;
+      }
+
+      let previewLink = rawLink
+        .replace("/view?usp=sharing", "/preview")
+        .replace("/view?usp=drivesdk", "/preview")
+        .replace("/view", "/preview");
+
+      document.getElementById("pdfFrame").src = previewLink;
+      document.getElementById("pdfViewerBox").style.display = "block";
+
+    } catch (error) {
+      alert("Error: " + error.message);
+    }
+  };
+
+  window.closePdfViewer = function() {
+    document.getElementById("pdfViewerBox").style.display = "none";
+    document.getElementById("pdfFrame").src = "";
+  };
+
+  window.premiumActive = () => {
+    window.location.href = "payment1.html";
+  };
+</script>
+
+
+
+
+  </body>
+</html>
