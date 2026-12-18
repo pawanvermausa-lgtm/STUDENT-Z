@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>student app</title>
+
+    <style>
+
+      h2 {
+        color: white;
+        background: blue;
+        border-radius: 20px;
+        width: 70px;
+        text-align: center;
+      }
+
+body {
+  margin: 0;
+  padding: 20px 15px;
+  background: skyblue;
+  font-family: Arial, sans-serif;
+  color: #292929;
+}
+      
+      .subject-card {
+        width: 10px 100px;
+        max-width: 400px;
+        box-sizing: border-box;
+        margin-left: 0%;
+        border-radius: 50px;
+        background: white;
+        text-align: center;
+      }
+
+      h1 {
+        color:#292929;
+        text-align: center;
+        padding-top: 2px;
+      }
+
+      .pdf-btn {
+        background: blue;
+        border-radius: 20px;
+      }
+
+      .pdf-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .image-btn {
+        background: blue;
+        border-radius: 20px;
+      }
+
+      .image-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .solve-btn {
+        background: green;
+        border-radius: 20px;
+      }
+
+      .solve-btn a {
+        color: white;
+        text-decoration: none;
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .buttons button {
+        width: 30%;
+      }
+
+      .buttons button:active {
+        opacity: o.8;
+      }
+
+      h3 {
+        width: 5px 70px;
+        background: blue;
+        color: white;
+        text-align: center;
+        border-radius: 20px;
+        padding: 20px;
+      }
+
+      .search-box {
+    margin: 20px 15px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 15px;
+    font-size: 17px;
+    border: 2px solid #2864e8;
+    border-radius: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+      h4 {
+        width: 80px;
+        background: green;
+        color: white;
+        text-align: center;
+        border-radius: 40px;
+        margin-left: 280px;
+        padding-bottom: 0%;
+        text-decoration: center;
+        
+      }
+
+      premium-card {
+        width: 10px;
+        background: blue;
+      }
+
+      
+      premium-btn {
+        background: blue;
+        text-align: center;
+        align-items: center;
+      }
+
+</style>
+    
+  </head>
+  <body>
+
+    <a href="homepage.html"><h2>BACK</h2></a>
+
+    <main>
+      <from>
+
+       <div class="search-box">
+    <input
+        type="search"
+        id="searchInput"
+        placeholder="Search subject, year...">
+      </div> 
+         
+        <h3>2025 previous year question paper</h3>
+
+        <h1>UP BOARD 2025 CLASS 10 <br>(HINDI)</h1>
+        <h4>FREE</h4>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1i7w_3PY3ctO3HfPS7r1I0ColMGy0YO0H/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</button>
+        <button class="image-btn"><a href="hindi10image2025.html">COMMING<br>...<br>SOON</a></button>
+        <button class="solve-btn"><a href="https://drive.google.com/file/d/1_GVVqvevBA1Qd0npKKjgLWHt3Ku20NO8/view?usp=drivesdk">SOLVE<br>QUESTION<br>PAPER</a></button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 10 <br>(ENGLISH)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1VqXx__DrD5MxJ6V4OSEN8ogkYZLqENeY/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="english10image2025.html">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="englishPremiumBtn" onclick="openEnglishPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 10 <br>(MATHMATICS)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1mj2YGENG7YjnigEQfv1mXU2zv1sTaViY/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="mathematics10image2025.html">COMMING<br>....<br>SOON</a>
+        </button>
+      <button class="solve-btn" id="mathPremiumBtn" onclick="openMathPremium()">
+  🔒 PREMIUM<br>SOLVE<br>PAPER
+</button>
+      </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 10 <br>(HOME SCIENCE)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1ncVs73da8_Mog1sl8mBd8tUtFAsF6SJv/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="science10image2025.html">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="homeSciencePremiumBtn" onclick="openHomeSciencePremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 10 <br>(SOCIAL SCIENCE)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1oKvJkw7aXu6CWf_scgFpjrbpyR63rY9T/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="">COMMING<br>....<br>SOON</a></button>
+         <button class="solve-btn" id="socialsciencePremiumBtn" onclick="opensocialsciencePremium()">
+  🔒 PREMIUM<br>SOLVE<br>PAPER
+</button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 10 <br>(DRAWING)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1w0J0Rnhy8yg6pSpohvL3t13ROVb7FU68/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="drawing10image2025.html">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="drawingPremiumBtn"
+          onclick="openDrawingPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER
+        </button>
+    </div>
+    </div>
+
+        <h1>UP BOARD 2025 CLASS 10 <br>(SASNSKRIT)</h1>
+    <div class="subject-card">
+      <div class="buttons">
+        <button class="pdf-btn"><a href="https://drive.google.com/file/d/1lmFf8UxKClX854LxU4Xd-duKk0RQ_lwD/view?usp=drivesdk">QUESTION<br>PAPER<br>PDF</a></button>
+        <button class="image-btn"><a href="sanskrit10image2025.html">COMMING<br>....<br>SOON</a></button>
+        <button class="solve-btn" id="sanskritPremiumBtn"
+          onclick="openSanskritPremium()">  🔒 PREMIUM<br>SOLVE<br>PAPER</button>
+    </div>
+    </div>
+
+        <h5>unlock all premium question<br>papers for 99 Rupees but<br><mark>new user only 49 rupees</mark></h5>
+
+        
+        <div class="premium-card">
+          <div class="buttons">
+            <button class="premium-btn" id="allPremiumBtn" onclick="premiumActive()">click on pay 49</>
+          </div>
+        </div>
+
+        
+        <hr>
+        <hr>
+        <h3>2024 previous year question paper<BR>COMMING SOON</BR></h3>
+
+        
+      </from>
+    </main>
+
+    
+<script>
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", function () {
+    const words = this.value
+        .toLowerCase()
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean);
+
+    const headings = document.querySelectorAll("h1");
+
+    headings.forEach(function (heading) {
+        const card = heading.nextElementSibling;
+
+        if (!card || !card.classList.contains("subject-card")) {
+            return;
+        }
+
+        const text = (
+            heading.textContent + " " + card.textContent
+        ).toLowerCase();
+
+        
+let match = true;
+
+for (let i = 0; i < words.length; i++) {
+    if (!text.includes(words[i])) {
+        match = false;
+        break;
+    }
+}
+
+        heading.style.display = match ? "" : "none";
+        card.style.display = match ? "" : "none";
+    });
+});
+</script>
+
+    <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js";
+  import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";
+  import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDswPxf3pir49NAUXrBI2QkGcez_HsFMWU",
+    authDomain: "student-app-c7483.firebaseapp.com",
+    projectId: "student-app-c7483",
+    storageBucket: "student-app-c7483.firebasestorage.app",
+    messagingSenderId: "25179306637",
+    appId: "1:25179306637:web:b0e956c19983341e3400c4",
+    measurementId: "G-45E8PRNREF"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+
+  let currentUser = null;
+
+  onAuthStateChanged(auth, (user) => {
+    currentUser = user;
+  });
+
+  // Yeh ek hi function aapke saare subjects ke liye kaam karega
+  async function checkAndOpenPaper(subjectFieldName) {
+    if (!currentUser) {
+      alert("Pehle app mein Login karein!");
+      return;
+    }
+
+    try {
+      // 1. User ka premium status check karna ('user' collection se)
+      const userRef = doc(db, "user", currentUser.uid);
+      const userSnap = await getDoc(userRef);
+
+      if (!userSnap.exists()) {
+        alert("Student record nahi mila.");
+        return;
+      }
+
+      const studentData = userSnap.data();
+
+      // Aapke Firestore screenshot ke hisab se '10UPBOARD2025' ya 'premiumActive' check kar rahe hain
+      if (studentData["10UPBOARD2025"] === true || studentData.premiumActive === true) {
+        
+        // 2. Agar premium hai, toh 'PAPERS' collection se link nikalna
+        const paperRef = doc(db, "PAPERS", "10UPBOARD2025");
+        const paperSnap = await getDoc(paperRef);
+
+        if (paperSnap.exists()) {
+          const papersData = paperSnap.data();
+          const pdfLink = papersData[subjectFieldName];
+
+          if (pdfLink) {
+            window.open(pdfLink, "_blank");
+          } else {
+            alert("Yeh paper abhi upload nahi hua hai, jald hi aayega!");
+          }
+        } else {
+          alert("Papers database nahi mila.");
+        }
+
+      } else {
+        // Agar premium nahi hai toh payment page par bhejein
+        window.location.href = "payment.html";
+      }
+
+    } catch (error) {
+      console.error(error);
+      alert("Error aa gaya hai, kripya dubara koshish karein.");
+    }
+  }
+
+  // Aapke HTML buttons ke saare purane onclick functions ko yahan jod diya hai:
+  window.openEnglishPremium = () => checkAndOpenPaper("ENGLISH");
+  window.openMathPremium = () => checkAndOpenPaper("MATH");
+  window.openHomeSciencePremium = () => checkAndOpenPaper("HOME SCIENCE");
+  window.opensocialsciencePremium = () => checkAndOpenPaper("SOCIAL SCIENCE");
+  window.openDrawingPremium = () => checkAndOpenPaper("DRAWING");
+  window.openSanskritPremium = () => checkAndOpenPaper("SANSKRIT");
+
+  // Neeche wala "click on pay 49" button
+  window.premiumActive = () => {
+    window.location.href = "payment.html";
+  };
+</script>
+
+
+  </body>
+</html>
