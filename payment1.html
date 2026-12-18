@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student App Premium Payment</title>
+</head>
+
+<body>
+
+    <h1>Student App Premium</h1>
+
+    <h2>All Question Papers Pdf</h2>
+
+    <h2>Price: ₹99</h2>
+
+    <p>Scan the QR Code below to make payment.</p>
+
+  <h2>Scan & Pay</h2>
+
+<iframe
+    src="https://drive.google.com/file/d/1gkRS4AdmBsXvOhh3LFa6BP5wAaW4JCdm/preview"
+    width="300"
+    height="350"
+    allow="autoplay">
+</iframe>
+
+<p>Scan this QR Code using any UPI app.</p>
+  
+  <h2>After Payment</h2>
+
+<p>Click below to send payment details.</p>
+
+
+<p>Enter your Transaction ID (UTR):</p>
+
+<input
+    type="text"
+    id="transactionId"
+    placeholder="Enter Transaction ID"
+>
+
+<br><br>
+
+<button onclick="sendPayment()">
+    Send Payment Details on WhatsApp
+</button>
+
+  
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js";
+
+import {
+    getAuth,
+    onAuthStateChanged
+} from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";
+
+// यहाँ student.html वाला अपना Firebase Config डालें
+const firebaseConfig = {
+    apiKey: "AIzaSyDswPxf3pir49NAUXrBI2QkGcez_HsFMWU",
+    authDomain: "student-app-c7483.firebaseapp.com",
+    projectId: "student-app-c7483",
+    storageBucket: "student-app-c7483.firebasestorage.app",
+    messagingSenderId: "25179306637",
+    appId: "1:25179306637:web:b0e956c19983341e3400c4"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+let currentStudent = null;
+
+onAuthStateChanged(auth, (user) => {
+    currentStudent = user;
+});
+
+window.sendPayment = function () {
+
+    if (!currentStudent) {
+        alert("Please login first.");
+        return;
+    }
+
+    const transactionId =
+        document.getElementById("transactionId").value.trim();
+
+    if (!transactionId) {
+        alert("Please enter your Transaction ID.");
+        return;
+    }
+
+    const phone = "918115755229";
+
+    const message =
+        "Student App Premium Payment Request\n\n" +
+        "Email: " + currentStudent.email + "\n" +
+        "Student UID: " + currentStudent.uid + "\n" +
+        "Plan: 10upAllPremium\n" +
+        "Amount: ₹49\n" +
+        "Transaction ID: " + transactionId + "\n\n" +
+        "Please verify my payment.";
+
+    const url =
+        "https://wa.me/" + phone +
+        "?text=" + encodeURIComponent(message);
+
+    window.location.href = url;
+};
+</script>
+</body>
+</html>
