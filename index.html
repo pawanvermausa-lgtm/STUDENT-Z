@@ -186,6 +186,8 @@
     // 2. App open hote hi check karein ki user pehle se login hai ya nahi
     onAuthStateChanged(auth, (user) => {
       if (user) {
+localStorage.setItem("studentapp_loggedIn", "true");
+
         window.location.href = "homepage.html";
       } else {
         message.textContent = "Firebase initialized. You can log in or sign up.";
@@ -245,6 +247,7 @@
       await createStudentRecord(auth.currentUser);
       
       message.textContent = "Login successful!";
+localStorage.setItem("studentapp_loggedIn", "true");
       window.location.href = "homepage.html";
     } catch (error) {
       message.textContent = "Login failed: " + error.message;
@@ -270,6 +273,7 @@
       await createStudentRecord(auth.currentUser);
       
       message.textContent = "Signup successful! Redirecting...";
+
       window.location.href = "homepage.html";
     } catch (error) {
       message.textContent = "Signup failed: " + error.message;
