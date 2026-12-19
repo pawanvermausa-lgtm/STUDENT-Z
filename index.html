@@ -227,6 +227,9 @@
         signupBtn.disabled = true;
         message.textContent = "Logging in...";
 
+localStorage.setItem("studentZ_loggedIn", "true");
+
+
         await signInWithEmailAndPassword(auth, email, password);
         await createStudentRecord(auth.currentUser);
         window.location.href = "homepage.html";
