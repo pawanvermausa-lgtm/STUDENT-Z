@@ -3,11 +3,12 @@
 <head>
 
   <script>
-    if (localStorage.getItem("student-app_loggedIn") === "true") {
-      document.documentElement.style.display = "none";
+    if (localStorage.getItem("studentapp_loggedIn") === "true") {
+      document.write('<style>body { display: none !important; }</style>');
       window.location.replace("homepage.html");
     }
   </script>
+
 
 
   <meta charset="UTF-8">
