@@ -130,170 +130,144 @@
   </main>
 
   <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js";
+  import {
+    getAuth,
+    setPersistence,
+    browserLocalPersistence,
+    onAuthStateChanged,
+    signInWithEmailAndPassword,
+    createUserWithEmailAndPassword
+  } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";
+  import {
+    getFirestore,
+    doc,
+    getDoc,
+    setDoc
+  } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-firestore.js";
 
-import { getAuth, setPersistence, signInWithEmailAndPassword, browserLocalPersistence } from "https://gstatic.com";
+  const firebaseConfig = {
+    apiKey: "AIzaSyDswPxf3pir49NAUXrBI2QkGcez_HsFMWU",
+    authDomain: "student-app-c7483.firebaseapp.com",
+    projectId: "student-app-c7483",
+    storageBucket: "student-app-c7483.firebasestorage.app",
+    messagingSenderId: "25179306637",
+    appId: "1:25179306637:web:b0e956c19983341e3400c4",
+    measurementId: "G-45E8PRNREF"
+  };
 
-const auth = getAuth();
+  const message = document.getElementById("message");
+  const loginBtn = document.getElementById("loginBtn");
+  const signupBtn = document.getElementById("signupBtn");
+  const form = document.getElementById("authForm");
 
-// Login button click hone par yeh function chalayein
-function loginUser(email, password) {
-  setPersistence(auth, browserLocalPersistence)
-    .then(() => {
-      // Ab login karein
-      return signInWithEmailAndPassword(auth, email, password);
-    })
-    .then((userCredential) => {
-      // Login successful! Home page par bhej dein
-      window.location.href = "home.html";
-    })
-    .catch((error) => {
-      alert("Error: " + error.message);
+  let auth;
+  let db;
+
+  try {
+    const app = initializeApp(firebaseConfig);
+    auth = getAuth(app);
+    db = getFirestore(app);
+
+    // 1. Persistence ko localStorage par set karein (WebIntoApp APK ke liye zaroori)
+    setPersistence(auth, browserLocalPersistence);
+
+    // 2. App open hote hi check karein ki user pehle se login hai ya nahi
+    onAuthStateChanged(auth, (user) => {
+      if (user) {
+        window.location.href = "homepage.html";
+      } else {
+        message.textContent = "Firebase initialized. You can log in or sign up.";
+      }
     });
-}
 
-import { getAuth, onAuthStateChanged } from "https://gstatic.com";
-
-const auth = getAuth();
-
-onAuthStateChanged(auth, (user) => {
-  if (user) {
-    // User pehle se login hai, seedha home page par bhej dein
-    window.location.href = "home.html";
-  } else {
-    // User login nahi hai, login page par hi rehne dein
-    console.log("User is signed out");
+  } catch (error) {
+    message.textContent = "Firebase setup error: " + error.message;
+    loginBtn.disabled = true;
+    signupBtn.disabled = true;
   }
-});
 
+  async function createStudentRecord(user) {
+    const userRef = doc(db, "user", user.uid);
+    const userSnapshot = await getDoc(userRef);
 
+    if (!userSnapshot.exists()) {
+      await setDoc(userRef, {
+        email: user.email || "",
+        "10UPBOARD2025": false,
+        "12UPBOARD2025": false,
+        "10CBSE2025": false,
+        "12CBSE2025": false
+      });
+    }
+  }
 
-    
-    import { initializeApp }
-      from "https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js";
+  function getCredentials() {
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value;
 
-    import {
-      getAuth,
-      signInWithEmailAndPassword,
-      createUserWithEmailAndPassword
-    } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";
+    if (!email || !password) {
+      throw new Error("Please enter your email and password.");
+    }
 
-    import {
-  getFirestore,
-  doc,
-  getDoc,
-  setDoc
-} from "https://www.gstatic.com/firebasejs/13.0.0/firebase-firestore.js";
+    if (password.length < 6) {
+      throw new Error("Password must be at least 6 characters.");
+    }
 
-    const firebaseConfig = {
-      apiKey:  "AIzaSyDswPxf3pir49NAUXrBI2QkGcez_HsFMWU",
-      authDomain: "student-app-c7483.firebaseapp.com",
-      projectId: "student-app-c7483",
-      storageBucket: "student-app-c7483.firebasestorage.app",
-      messagingSenderId: "25179306637",
-      appId: "1:25179306637:web:b0e956c19983341e3400c4",
-      measurementId: "G-45E8PRNREF"
-    };
+    return { email, password };
+  }
 
-    const message = document.getElementById("message");
-    const loginBtn = document.getElementById("loginBtn");
-    const signupBtn = document.getElementById("signupBtn");
-    const form = document.getElementById("authForm");
-
-    let auth;
-    let db;
+  // Login Form Submit
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!auth) return;
 
     try {
-      const app = initializeApp(firebaseConfig);
-      auth = getAuth(app);
-      db = getFirestore(app);
-      message.textContent = "Firebase initialized. You can log in or sign up.";
-    } catch (error) {
-      message.textContent = "Firebase setup error: " + error.message;
+      const { email, password } = getCredentials();
+
       loginBtn.disabled = true;
       signupBtn.disabled = true;
+      message.textContent = "Logging in...";
+
+      await setPersistence(auth, browserLocalPersistence);
+      await signInWithEmailAndPassword(auth, email, password);
+      await createStudentRecord(auth.currentUser);
+      
+      message.textContent = "Login successful!";
+      window.location.href = "homepage.html";
+    } catch (error) {
+      message.textContent = "Login failed: " + error.message;
+    } finally {
+      loginBtn.disabled = false;
+      signupBtn.disabled = false;
     }
+  });
 
-    async function createStudentRecord(user) {
+  // Signup Button Click
+  signupBtn.addEventListener("click", async () => {
+    if (!auth) return;
 
-  const userRef = doc(db, "user", user.uid);
+    try {
+      const { email, password } = getCredentials();
 
-  const userSnapshot = await getDoc(userRef);
+      loginBtn.disabled = true;
+      signupBtn.disabled = true;
+      message.textContent = "Creating your account...";
 
-  if (!userSnapshot.exists()) {
-
-    await setDoc(userRef, {
-      email: user.email || "",
-      "10UPBOARD2025": false,
-      "12UPBOARD2025": false,
-      "10CBSE2025": false,
-      "12CBSE2025": false
-    });
-
-  }
-}
-
-    function getCredentials() {
-      const email = document.getElementById("email").value.trim();
-      const password = document.getElementById("password").value;
-
-      if (!email || !password) {
-        throw new Error("Please enter your email and password.");
-      }
-
-      if (password.length < 6) {
-        throw new Error("Password must be at least 6 characters.");
-      }
-
-      return { email, password };
+      await setPersistence(auth, browserLocalPersistence);
+      await createUserWithEmailAndPassword(auth, email, password);
+      await createStudentRecord(auth.currentUser);
+      
+      message.textContent = "Signup successful! Redirecting...";
+      window.location.href = "homepage.html";
+    } catch (error) {
+      message.textContent = "Signup failed: " + error.message;
+    } finally {
+      loginBtn.disabled = false;
+      signupBtn.disabled = false;
     }
+  });
+</script>
 
-    form.addEventListener("submit", async (event) => {
-      event.preventDefault();
-
-      if (!auth) return;
-
-      try {
-        const { email, password } = getCredentials();
-
-        loginBtn.disabled = true;
-        signupBtn.disabled = true;
-        message.textContent = "Logging in...";
-
-
-
-        await signInWithEmailAndPassword(auth, email, password);
-        await createStudentRecord(auth.currentUser);
-        window.location.href = "homepage.html";
-
-        message.textContent = "Login successful!";
-      } catch (error) {
-        message.textContent = "Login failed: " + error.message;
-      } finally {
-        loginBtn.disabled = false;
-        signupBtn.disabled = false;
-      }
-    });
-
-    signupBtn.addEventListener("click", async () => {
-      if (!auth) return;
-
-      try {
-        const { email, password } = getCredentials();
-
-        loginBtn.disabled = true;
-        signupBtn.disabled = true;
-        message.textContent = "Creating your account...";
-
-        await createUserWithEmailAndPassword(auth, email, password);
-        await createStudentRecord(auth.currentUser);
-        message.textContent = "Signup successful! Your account is created.";
-      } catch (error) {
-        message.textContent = "Signup failed: " + error.message;
-      } finally {
-        loginBtn.disabled = false;
-        signupBtn.disabled = false;
-      }
-    });
-  </script>
 </body>
 </html>
