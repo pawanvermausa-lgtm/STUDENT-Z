@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
+  <script>
+    if (localStorage.getItem("student-app_loggedIn") === "true") {
+      document.documentElement.style.display = "none";
+      window.location.replace("homepage.html");
+    }
+  </script>
+
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student App</title>
@@ -95,13 +104,6 @@
       overflow-wrap: anywhere;
     }
   </style>
-
-  <script>
-    if (localStorage.getItem("studentZ_loggedIn") === "true") {
-      window.location.replace("homepage.html");
-    }
-  </script>
-  <!-- Baaki aapka purana head code yahan rahega -->
 
 </head>
 
