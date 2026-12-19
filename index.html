@@ -284,6 +284,30 @@ localStorage.setItem("studentapp_loggedIn", "true");
       signupBtn.disabled = false;
     }
   });
+
+const googleBtn = document.getElementById("googleBtn");
+const provider = new GoogleAuthProvider();
+
+googleBtn.addEventListener("click", async () => {
+  try {
+    googleBtn.disabled = true;
+    message.textContent = "Opening Google Sign-In...";
+
+    await setPersistence(auth, browserLocalPersistence);
+    const result = await signInWithPopup(auth, provider);
+    
+    // Firestore mein student ka data banayein (aapka purana function)
+    await createStudentRecord(result.user);
+
+    localStorage.setItem("studentapp_loggedIn", "true");
+    window.location.replace("homepage.html");
+  } catch (error) {
+    message.textContent = "Google Login failed: " + error.message;
+  } finally {
+    googleBtn.disabled = false;
+  }
+});
+
 </script>
 
 </body>
