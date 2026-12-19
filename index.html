@@ -273,6 +273,8 @@ localStorage.setItem("studentapp_loggedIn", "true");
       await createStudentRecord(auth.currentUser);
       
       message.textContent = "Signup successful! Redirecting...";
+localStorage.setItem("studentapp_loggedIn", "true");
+
 
       window.location.href = "homepage.html";
     } catch (error) {
