@@ -131,9 +131,41 @@
 
   <script type="module">
 
-    if (localStorage.getItem("studentLoggedIn") === "true") {
-  window.location.href = "homepage.html";
+import { getAuth, setPersistence, signInWithEmailAndPassword, browserLocalPersistence } from "https://gstatic.com";
+
+const auth = getAuth();
+
+// Login button click hone par yeh function chalayein
+function loginUser(email, password) {
+  setPersistence(auth, browserLocalPersistence)
+    .then(() => {
+      // Ab login karein
+      return signInWithEmailAndPassword(auth, email, password);
+    })
+    .then((userCredential) => {
+      // Login successful! Home page par bhej dein
+      window.location.href = "home.html";
+    })
+    .catch((error) => {
+      alert("Error: " + error.message);
+    });
 }
+
+import { getAuth, onAuthStateChanged } from "https://gstatic.com";
+
+const auth = getAuth();
+
+onAuthStateChanged(auth, (user) => {
+  if (user) {
+    // User pehle se login hai, seedha home page par bhej dein
+    window.location.href = "home.html";
+  } else {
+    // User login nahi hai, login page par hi rehne dein
+    console.log("User is signed out");
+  }
+});
+
+
 
     
     import { initializeApp }
@@ -227,7 +259,6 @@
         signupBtn.disabled = true;
         message.textContent = "Logging in...";
 
-localStorage.setItem("studentZ_loggedIn", "true");
 
 
         await signInWithEmailAndPassword(auth, email, password);
