@@ -125,16 +125,13 @@
     </div>
   </div>
 
-  <script type="module">
-        import { initializeApp }
-      from "https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js";
-
-    import{ getAuth, onAuthStateChanged, signOut }from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";
-
+    <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js";
+    import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";
     import { getFirestore, doc, getDoc, updateDoc } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-firestore.js";
 
     const firebaseConfig = {
-      apiKey:  "AIzaSyDswPxf3pir49NAUXrBI2QkGcez_HsFMWU",
+      apiKey: "AIzaSyDswPxf3pir49NAUXrBI2QkGcez_HsFMWU",
       authDomain: "student-app-c7483.firebaseapp.com",
       projectId: "student-app-c7483",
       storageBucket: "student-app-c7483.firebasestorage.app",
@@ -158,22 +155,18 @@
         studentId.textContent = user.uid;
 
         const adminUID = "egLDyBds4nfnjpxQNUWuGiH6pDB2";
-        document.getElementById("adminSection").style.display = (user.uid === adminUID) ? "block" : "none";
+        const adminSection = document.getElementById("adminSection");
+        if (adminSection) {
+          adminSection.style.display = (user.uid === adminUID) ? "block" : "none";
+        }
       } else {
         localStorage.removeItem("studentapp_loggedIn");
         window.location.replace("index.html");
       }
-
-        window.location.replace("index.html");
-      }
     });
 
-    logoutBtn.addEventListener("click", async () => { 
-localStorage.removeItem("studentapp_loggedIn");
-      await signOut(auth);
-      window.location.replace("index.html");
-    });
-
+    logoutBtn.addEventListener("click", async () => {
+      localStorage.removeItem("studentapp_loggedIn");
       await signOut(auth);
       window.location.replace("index.html");
     });
@@ -231,5 +224,6 @@ localStorage.removeItem("studentapp_loggedIn");
       }
     };
   </script>
+
 </body>
 </html>
