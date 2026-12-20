@@ -112,5 +112,22 @@ body {
   </a>
 </nav>
 
+<script type="module">
+
+import { getAuth, signOut } from "https://gstatic.com";
+
+const auth = getAuth();
+document.getElementById("logoutBtn").addEventListener("click", () => {
+  signOut(auth).then(() => {
+    localStorage.clear();
+    window.location.replace("index.html");
+  }).catch((error) => {
+    alert("Logout Error: " + error.message);
+  });
+});
+
+
+<script>
+
     </body>
 </html>
