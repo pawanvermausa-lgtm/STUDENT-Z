@@ -160,11 +160,21 @@
         const adminUID = "egLDyBds4nfnjpxQNUWuGiH6pDB2";
         document.getElementById("adminSection").style.display = (user.uid === adminUID) ? "block" : "none";
       } else {
+      } else {
+        localStorage.removeItem("studentapp_loggedIn");
+        window.location.replace("index.html");
+      }
+
         window.location.replace("index.html");
       }
     });
 
-    logoutBtn.addEventListener("click", async () => {
+    logoutBtn.addEventListener("click", async () => { 
+localStorage.removeItem("studentapp_loggedIn");
+      await signOut(auth);
+      window.location.replace("index.html");
+    });
+
       await signOut(auth);
       window.location.replace("index.html");
     });
